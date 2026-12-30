@@ -1,0 +1,28 @@
+# 若需要 CUDA 12.4 构建,请改用官方源安装:
+#   pip install torch==2.4.0 torchvision==0.19.0 --index-url https://download.pytorch.org/whl/cu124
+torch==2.4.0
+torchvision==0.19.0
+
+# ---------- 数值计算 / 图像 ----------
+numpy==2.2.6
+opencv-python==4.12.0.88
+Pillow==11.3.0
+matplotlib==3.10.7
+pandas==2.2.3
+pyarrow==18.1.0
+
+# ---------- CLIP / 文本编码 ----------
+# OpenAI CLIP (import clip)。该包不在 PyPI,需从源码安装:
+#   pip install git+https://github.com/openai/CLIP.git
+# (注意:PyPI 上有个同名 "clip" 包是另一款工具,勿混用)
+git+https://github.com/openai/CLIP.git
+open-clip-torch==3.2.0
+transformers==4.30.0
+
+# ---------- CLIP 的间接依赖 ----------
+ftfy==6.3.1
+regex==2025.9.18
+tqdm==4.65.2
+
+# ---------- 工具 ----------
+termcolor==3.1.0
